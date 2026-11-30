@@ -1,0 +1,16 @@
+[project]
+name = "llm-internals"
+version = "0.1.0"
+description = "30-Day AI Engineering Bootcamp — LLM internals from scratch (GPT, BPE, KV cache, Llama blocks, FSM constrained decoding, evals, and GRPO)."
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "torch",
+    "numpy",
+    "tiktoken",
+    "pytest",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["."]
+python_files = ["test_*.py"]
